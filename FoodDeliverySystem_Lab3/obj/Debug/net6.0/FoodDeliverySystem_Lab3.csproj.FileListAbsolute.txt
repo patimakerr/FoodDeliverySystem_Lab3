@@ -1,0 +1,5 @@
+C:\Users\ASUS\source\repos\FoodDeliverySystem_Lab3\FoodDeliverySystem_Lab3\obj\Debug\net6.0\FoodDeliverySystem_Lab3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ASUS\source\repos\FoodDeliverySystem_Lab3\FoodDeliverySystem_Lab3\obj\Debug\net6.0\FoodDeliverySystem_Lab3.AssemblyInfoInputs.cache
+C:\Users\ASUS\source\repos\FoodDeliverySystem_Lab3\FoodDeliverySystem_Lab3\obj\Debug\net6.0\FoodDeliverySystem_Lab3.AssemblyInfo.cs
+C:\Users\ASUS\source\repos\FoodDeliverySystem_Lab3\FoodDeliverySystem_Lab3\obj\Debug\net6.0\FoodDeliverySystem_Lab3.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\source\repos\FoodDeliverySystem_Lab3\FoodDeliverySystem_Lab3\obj\Debug\net6.0\FoodDeliverySystem_Lab3.sourcelink.json
