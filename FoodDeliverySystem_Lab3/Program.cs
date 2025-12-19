@@ -10,7 +10,6 @@ namespace FoodDeliverySystem_Lab3
         {
             Console.WriteLine("Система управления заказами доставки еды");
 
-            // Демонстрация работы системы
             DemonstrateSystem();
 
             Console.WriteLine("\nНажмите любую клавишу для выхода...");
@@ -19,13 +18,11 @@ namespace FoodDeliverySystem_Lab3
 
         static void DemonstrateSystem()
         {
-            // Создание тестовых данных
             var customer = new Customer(1, "Иван Иванов", "555-1234", "ул. Главная, 123");
             var pizza = new MenuItem(1, "Пицца Маргарита", 12.99m, "Основное");
             var cola = new MenuItem(2, "Кола", 2.50m, "Напитки");
             var pasta = new MenuItem(3, "Паста Карбонара", 10.99m, "Основное");
 
-            // Сервисы
             var orderService = new OrderService();
             var pricingService = new PricingService();
             var notificationService = new NotificationService();
